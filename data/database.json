@@ -1,0 +1,200 @@
+{
+  "users": [
+    {
+      "id": "owner-001",
+      "name": "Oswaldo",
+      "email": "oswaldo@steakhouse.com",
+      "password": "40028922",
+      "role": "owner",
+      "phone": "11999999999",
+      "createdAt": "2024-01-01T10:00:00Z",
+      "active": true
+    },
+    {
+      "id": "emp-001",
+      "name": "Maria Santos",
+      "email": "maria@steakhouse.com",
+      "password": "maria123",
+      "role": "employee",
+      "phone": "11988888888",
+      "createdAt": "2024-01-05T10:00:00Z",
+      "active": true
+    },
+    {
+      "id": "emp-002",
+      "name": "Carlos Oliveira",
+      "email": "carlos@steakhouse.com",
+      "password": "carlos123",
+      "role": "manager",
+      "phone": "11987654321",
+      "createdAt": "2024-01-10T10:00:00Z",
+      "active": true
+    },
+    {
+      "id": "emp-003",
+      "name": "Ana Silva",
+      "email": "ana@steakhouse.com",
+      "password": "ana123",
+      "role": "employee",
+      "phone": "11986543210",
+      "createdAt": "2024-01-12T10:00:00Z",
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "Combo Pequeno",
+      "description": "Hambúrguer + Batata",
+      "price": 10.00,
+      "icon": "🍔",
+      "category": "combos",
+      "active": true
+    },
+    {
+      "id": "prod-002",
+      "name": "Combo Médio",
+      "description": "Hambúrguer + Batata + Refri",
+      "price": 20.00,
+      "icon": "🍔",
+      "category": "combos",
+      "active": true
+    },
+    {
+      "id": "prod-003",
+      "name": "Combo Grande",
+      "description": "Duplo + Batata G + Refri 600",
+      "price": 30.00,
+      "icon": "🍔",
+      "category": "combos",
+      "active": true
+    },
+    {
+      "id": "prod-004",
+      "name": "Chopp Artesanal",
+      "description": "500ml estupidamente gelado",
+      "price": 8.50,
+      "icon": "🍺",
+      "category": "bebidas",
+      "active": true
+    },
+    {
+      "id": "prod-005",
+      "name": "Costela BBQ",
+      "description": "Costela auma ao molho",
+      "price": 8.00,
+      "icon": "🍖",
+      "category": "carnes",
+      "active": true
+    },
+    {
+      "id": "prod-006",
+      "name": "Picanha Grelhada",
+      "description": "Picanha suculenta com sal grosso",
+      "price": 45.00,
+      "icon": "🥩",
+      "category": "carnes",
+      "active": true
+    },
+    {
+      "id": "prod-007",
+      "name": "Batata Frita",
+      "description": "Batata crocante e quentinha",
+      "price": 5.00,
+      "icon": "🍟",
+      "category": "acompanhamentos",
+      "active": true
+    },
+    {
+      "id": "prod-008",
+      "name": "Refrigerante",
+      "description": "Refrigerante gelado 350ml",
+      "price": 3.50,
+      "icon": "🥤",
+      "category": "bebidas",
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "order-001",
+      "customerId": "cust-001",
+      "customerName": "João Cliente",
+      "customerPhone": "11991234567",
+      "customerEmail": "cliente@email.com",
+      "items": [
+        {
+          "productId": "prod-001",
+          "name": "Combo Pequeno",
+          "quantity": 2,
+          "price": 10.00
+        }
+      ],
+      "total": 20,
+      "status": "completed",
+      "employeeId": "emp-001",
+      "createdAt": "2024-01-15T12:30:00Z",
+      "completedAt": "2024-01-15T12:45:00Z",
+      "notes": ""
+    },
+    {
+      "id": "order-002",
+      "customerId": "cust-002",
+      "customerName": "Maria Oliveira",
+      "customerPhone": "11987654321",
+      "customerEmail": "maria@email.com",
+      "items": [
+        {
+          "productId": "prod-006",
+          "name": "Picanha Grelhada",
+          "quantity": 1,
+          "price": 45.00
+        },
+        {
+          "productId": "prod-007",
+          "name": "Batata Frita",
+          "quantity": 1,
+          "price": 5.00
+        }
+      ],
+      "total": 50,
+      "status": "pending",
+      "employeeId": "emp-002",
+      "createdAt": "2024-03-06T14:30:00Z",
+      "notes": ""
+    }
+  ],
+  "timeclock": [
+    {
+      "id": "clock-001",
+      "employeeId": "emp-001",
+      "type": "entry",
+      "timestamp": "2024-01-15T08:00:00Z",
+      "date": "2024-01-15"
+    },
+    {
+      "id": "clock-002",
+      "employeeId": "emp-001",
+      "type": "exit",
+      "timestamp": "2024-01-15T17:00:00Z",
+      "date": "2024-01-15"
+    },
+    {
+      "id": "clock-003",
+      "employeeId": "emp-002",
+      "type": "entry",
+      "timestamp": "2024-03-06T08:30:00Z",
+      "date": "2024-03-06"
+    }
+  ],
+  "settings": {
+    "businessName": "🥩 Steak House",
+    "businessPhone": "11999999999",
+    "businessAddress": "Rua Principal, 123",
+    "businessCity": "São Paulo",
+    "businessState": "SP",
+    "cnpj": "12.345.678/0001-90",
+    "taxRate": 0.15,
+    "currency": "BRL"
+  }
+}
